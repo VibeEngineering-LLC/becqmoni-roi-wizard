@@ -1,5 +1,9 @@
 # Конструктор ROI и наборов нуклидов для BecqMoni
 
+> **Unofficial project.** Not affiliated with, endorsed, sponsored or approved by the BecqMoni authors. BecqMoni is the name of their software and is used here only to indicate compatibility.
+>
+> **Неофициальный проект.** Не связан с авторами BecqMoni, не одобрен и не спонсирован ими. BecqMoni — название их программы; используется только для указания совместимости.
+
 **Live:** https://vibeengineering-llc.github.io/becqmoni-roi-wizard/
 
 Сборка ROI-конфигураций [BecqMoni](https://github.com/Am6er/BecqMoni) (формат `120920`)
